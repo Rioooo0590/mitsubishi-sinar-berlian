@@ -1,0 +1,1297 @@
+/* =========================================================
+   ELEGANT & PROFESSIONAL DESIGN — MITSUBISHI MOTORS IDENTIC
+   - Floating Pill Navbar Proporsional dengan Nama Lengkap
+   - GSAP Smooth Animations
+   ========================================================= */
+
+:root {
+    --mitsu-red: #E60012;
+    --mitsu-red-dark: #B8000E;
+    --mitsu-black: #0F1115;
+    --mitsu-charcoal: #1B1E24;
+    --mitsu-gray: #F6F7F9;
+    --mitsu-border: #E3E6EC;
+    --mitsu-text: #16181D;
+    --mitsu-muted: #5F6672;
+    --white: #FFFFFF;
+    --wa-green: #25D366;
+    --wa-green-dark: #1DA851;
+    --shadow-sm: 0 4px 16px rgba(15, 17, 21, 0.04);
+    --shadow-md: 0 14px 36px rgba(15, 17, 21, 0.08);
+    --shadow-lg: 0 20px 48px rgba(15, 17, 21, 0.12);
+    --shadow-pill: 0 12px 32px rgba(15, 17, 21, 0.16);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--white);
+    color: var(--mitsu-text);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 28px;
+}
+
+/* Top Bar */
+.top-bar {
+    background-color: var(--mitsu-black);
+    color: #D8DCE3;
+    font-size: 0.8rem;
+    letter-spacing: 0.2px;
+    padding: 9px 0;
+    border-bottom: 2px solid var(--mitsu-red);
+}
+
+.top-bar-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.top-bar i {
+    color: var(--mitsu-red);
+    margin-right: 5px;
+}
+
+.top-bar a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: 600;
+    transition: opacity 0.2s;
+}
+
+.top-bar a:hover {
+    opacity: 0.85;
+}
+
+.top-bar a i {
+    color: var(--wa-green);
+}
+
+/* =========================================================
+   NAVBAR AWAL STANDAR
+   ========================================================= */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--white);
+    border-bottom: 1px solid var(--mitsu-border);
+    box-shadow: var(--shadow-sm);
+    padding: 12px 0;
+}
+
+.navbar-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.navbar-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.mitsubishi-svg-logo {
+    display: block;
+    flex-shrink: 0;
+}
+
+.brand-text-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-main {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 0.95rem;
+    letter-spacing: 0.6px;
+    color: var(--mitsu-black);
+    line-height: 1.15;
+}
+
+.brand-sub {
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: var(--mitsu-muted);
+    line-height: 1.2;
+}
+
+.navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: var(--mitsu-text);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 0.84rem;
+    padding: 7px 14px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background-color: var(--mitsu-red);
+    color: var(--white);
+}
+
+body.dark-mode .navbar {
+    background-color: #151921;
+    border-bottom-color: #2A2F3A;
+}
+
+body.dark-mode .brand-main {
+    color: #FFFFFF;
+}
+
+body.dark-mode .brand-sub {
+    color: #A7B0C0;
+}
+
+body.dark-mode .nav-link {
+    color: #E5E9F0;
+}
+
+body.dark-mode .nav-link:hover,
+body.dark-mode .nav-link.active {
+    background-color: var(--mitsu-red);
+    color: #FFFFFF;
+}
+
+/* =========================================================
+   HERO SECTION ELEGANT: BANNER UTUH + RIO TANPA BACKGROUND
+   ========================================================= */
+.hero-section {
+    background: linear-gradient(180deg, #FFFFFF 0%, #FAFBFD 100%);
+    padding: 38px 0 56px;
+    border-bottom: 1px solid var(--mitsu-border);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 2.45fr 1fr;
+    gap: 36px;
+    align-items: center;
+}
+
+/* Banner Utuh Tidak Terpotong */
+.hero-banner-wrapper {
+    width: 100%;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid var(--mitsu-border);
+    box-shadow: var(--shadow-md);
+    background-color: var(--white);
+}
+
+.banner-img-full {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* Foto Rio Tanpa Background (Clean, Elegant & Authoritative) */
+.hero-sales-clean {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: transparent;
+    padding: 10px 14px;
+}
+
+.sales-photo-transparent {
+    width: 100%;
+    max-width: 240px;
+    background: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    margin-bottom: 18px;
+}
+
+.sales-person-img {
+    width: 100%;
+    height: auto;
+    max-height: 340px;
+    object-fit: contain;
+    display: block;
+    background: transparent;
+}
+
+.sales-caption {
+    width: 100%;
+}
+
+.sales-name {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.85rem;
+    font-weight: 800;
+    color: var(--mitsu-black);
+    letter-spacing: 1.5px;
+    line-height: 1.1;
+    margin-bottom: 5px;
+}
+
+.sales-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--mitsu-red);
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.sales-line {
+    width: 48px;
+    height: 2.5px;
+    background-color: var(--mitsu-red);
+    margin: 0 auto 10px;
+}
+
+.sales-dealer-note {
+    font-size: 0.84rem;
+    color: var(--mitsu-muted);
+    font-weight: 600;
+}
+
+/* =========================================================
+   SHOP SECTION: GAMBAR MOBIL FULL BORDER + SERIES + TOMBOL PROMO WA
+   ========================================================= */
+.shop-section {
+    background-color: var(--mitsu-gray);
+    padding: 84px 0;
+}
+
+.section-header {
+    text-align: center;
+    max-width: 740px;
+    margin: 0 auto 48px;
+}
+
+.section-eyebrow {
+    display: inline-block;
+    color: var(--mitsu-red);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.78rem;
+    letter-spacing: 2.2px;
+    margin-bottom: 8px;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.1rem;
+    font-weight: 800;
+    color: var(--mitsu-black);
+    letter-spacing: 0.5px;
+    margin-bottom: 14px;
+}
+
+.title-accent {
+    width: 56px;
+    height: 3px;
+    background-color: var(--mitsu-red);
+    margin: 0 auto 18px;
+}
+
+.section-desc {
+    color: var(--mitsu-muted);
+    font-size: 0.96rem;
+    margin-bottom: 28px;
+}
+
+/* Filter Tabs Clean & Elegant */
+.filter-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 10px 22px;
+    border: 1.5px solid var(--mitsu-black);
+    background-color: var(--white);
+    color: var(--mitsu-black);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.82rem;
+    letter-spacing: 0.4px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.22s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: var(--mitsu-red);
+    border-color: var(--mitsu-red);
+    color: var(--white);
+    box-shadow: 0 6px 16px rgba(230, 0, 18, 0.22);
+}
+
+/* Shop Grid */
+.shop-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Card Mobil Full Border & Elegan */
+.car-card {
+    background-color: var(--white);
+    border: 2px solid var(--mitsu-black);
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.car-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--mitsu-red);
+}
+
+/* Gambar Mobil Full Border */
+.car-image-box {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-bottom: 2px solid var(--mitsu-black);
+    background-color: var(--white);
+    overflow: hidden;
+    transition: border-color 0.28s ease;
+}
+
+.car-card:hover .car-image-box {
+    border-bottom-color: var(--mitsu-red);
+}
+
+.car-img-full {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.car-card:hover .car-img-full {
+    transform: scale(1.04);
+}
+
+.car-body {
+    padding: 22px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.car-category {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 700;
+    color: var(--mitsu-red);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.car-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.16rem;
+    font-weight: 800;
+    color: var(--mitsu-black);
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--mitsu-border);
+}
+
+/* Daftar Series / Varian Produk Mobil */
+.series-list {
+    list-style: none;
+    margin-bottom: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.series-list li {
+    font-size: 0.83rem;
+    font-weight: 500;
+    color: #2A2E37;
+    padding-left: 14px;
+    position: relative;
+    line-height: 1.45;
+}
+
+.series-list li::before {
+    content: '▪';
+    color: var(--mitsu-red);
+    position: absolute;
+    left: 0;
+    top: -1px;
+    font-size: 0.8rem;
+}
+
+/* Tombol Dapatkan Promo (Masuk ke WA) */
+.btn-promo-wa {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: 100%;
+    background-color: var(--mitsu-red);
+    color: var(--white);
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.88rem;
+    letter-spacing: 0.4px;
+    padding: 13px 18px;
+    border-radius: 6px;
+    transition: background-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-promo-wa i {
+    font-size: 1.15rem;
+}
+
+.btn-promo-wa:hover {
+    background-color: var(--wa-green-dark);
+}
+
+/* Features Section */
+.features-section {
+    background-color: var(--white);
+    padding: 80px 0;
+    border-top: 1px solid var(--mitsu-border);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+}
+
+.feature-item {
+    padding: 36px 28px;
+    border: 1px solid var(--mitsu-border);
+    border-radius: 12px;
+    text-align: center;
+    background-color: var(--white);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--mitsu-black);
+}
+
+.feature-icon-wrap {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background-color: rgba(230, 0, 18, 0.08);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.feature-icon-wrap i {
+    font-size: 1.55rem;
+    color: var(--mitsu-red);
+}
+
+.feature-item h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.06rem;
+    font-weight: 800;
+    color: var(--mitsu-black);
+    margin-bottom: 10px;
+}
+
+.feature-item p {
+    font-size: 0.89rem;
+    color: var(--mitsu-muted);
+}
+
+/* =========================================================
+   FOOTER TENGAH BAWAH DENGAN IKON WA, FB, IG, TIKTOK
+   ========================================================= */
+.footer {
+    background-color: var(--mitsu-black);
+    color: #CCCCCC;
+    border-top: 3px solid var(--mitsu-red);
+}
+
+.footer-center-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 52px 28px 44px;
+}
+
+.footer-brand-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.footer-brand-header h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--white);
+    font-size: 1.12rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    line-height: 1.2;
+}
+
+.footer-brand-header span {
+    font-size: 0.8rem;
+    color: var(--mitsu-red);
+    font-weight: 600;
+}
+
+.footer-tagline {
+    max-width: 580px;
+    font-size: 0.88rem;
+    color: #9CA3AF;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+/* Ikon WA, FB, IG, TikTok di Tengah Bawah */
+.footer-social-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.social-circle {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background-color: var(--mitsu-charcoal);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: var(--white);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.social-circle:hover {
+    transform: translateY(-3px);
+    border-color: transparent;
+}
+
+.social-circle.wa:hover {
+    background-color: #25D366;
+    color: var(--white);
+}
+
+.social-circle.fb:hover {
+    background-color: #1877F2;
+    color: var(--white);
+}
+
+.social-circle.ig:hover {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    color: var(--white);
+}
+
+.social-circle.tt:hover {
+    background-color: var(--mitsu-red);
+    color: var(--white);
+}
+
+.footer-bottom {
+    background-color: #090A0D;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 16px 0;
+}
+
+.footer-bottom-center {
+    text-align: center;
+    font-size: 0.82rem;
+    color: #808794;
+}
+
+/* Floating WhatsApp */
+.floating-wa {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    background-color: var(--wa-green);
+    color: var(--white);
+    padding: 12px 20px;
+    border-radius: 50px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.86rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 8px 24px rgba(37, 211, 102, 0.35);
+    z-index: 999;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.floating-wa i {
+    font-size: 1.25rem;
+}
+
+.floating-wa:hover {
+    background-color: var(--wa-green-dark);
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN
+   ========================================================= */
+@media (max-width: 1024px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-sales-clean {
+        flex-direction: row;
+        justify-content: center;
+        text-align: left;
+        gap: 32px;
+        padding-top: 12px;
+    }
+
+    .sales-photo-transparent {
+        max-width: 190px;
+        margin-bottom: 0;
+    }
+
+    .sales-line {
+        margin: 0 0 10px 0;
+    }
+
+    .shop-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 16px;
+    }
+
+    .hero-sales-clean {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sales-line {
+        margin: 0 auto 10px;
+    }
+
+    .shop-grid,
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================================
+   TOMBOL MODE GELAP / TERANG & DARK MODE STYLES
+   ========================================================= */
+.theme-toggle-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: 1.5px solid var(--mitsu-black);
+    background-color: #EEF1F6;
+    color: var(--mitsu-black);
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 0.3px;
+    padding: 7px 13px;
+    border-radius: 999px;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(15, 17, 21, 0.08);
+    transition: background-color 0.22s ease, color 0.22s ease, border-color 0.22s ease, transform 0.2s ease;
+    white-space: nowrap;
+}
+
+.theme-toggle-btn:hover {
+    background-color: var(--mitsu-red);
+    border-color: var(--mitsu-red);
+    color: var(--white);
+}
+
+body.dark-mode {
+    --mitsu-gray: #14171D;
+    --mitsu-border: #2A2F3A;
+    --mitsu-text: #F2F4F8;
+    --mitsu-muted: #A7B0C0;
+    --white: #1C2028;
+    background-color: #101318;
+    color: #F2F4F8;
+}
+
+body.dark-mode .hero-section {
+    background: linear-gradient(180deg, #12151B 0%, #171B22 100%);
+    border-bottom-color: #2A2F3A;
+}
+
+body.dark-mode .hero-banner-wrapper {
+    background-color: #1C2028;
+    border-color: #2E3440;
+}
+
+body.dark-mode .sales-name {
+    color: #FFFFFF;
+}
+
+body.dark-mode .section-title {
+    color: #FFFFFF;
+}
+
+body.dark-mode .filter-btn {
+    background-color: #1C2028;
+    border-color: #3A4150;
+    color: #E5E9F0;
+}
+
+body.dark-mode .filter-btn:hover,
+body.dark-mode .filter-btn.active {
+    background-color: var(--mitsu-red);
+    border-color: var(--mitsu-red);
+    color: #FFFFFF;
+}
+
+body.dark-mode .car-card {
+    background-color: #1C2028;
+    border-color: #353C4A;
+}
+
+body.dark-mode .car-image-box {
+    background-color: #15181F;
+    border-bottom-color: #353C4A;
+}
+
+body.dark-mode .car-title {
+    color: #FFFFFF;
+    border-bottom-color: #2A2F3A;
+}
+
+body.dark-mode .series-list li {
+    color: #CBD2DF;
+}
+
+body.dark-mode .features-section {
+    background-color: #12151B;
+    border-top-color: #2A2F3A;
+}
+
+body.dark-mode .feature-item {
+    background-color: #1C2028;
+    border-color: #2B313D;
+}
+
+body.dark-mode .feature-item:hover {
+    border-color: #FF5A67;
+}
+
+body.dark-mode .feature-item h4 {
+    color: #FFFFFF;
+}
+
+body.dark-mode .theme-toggle-btn {
+    background-color: #2A3140;
+    border-color: #FFD54F;
+    color: #FFE082;
+}
+
+body.dark-mode .theme-toggle-btn:hover {
+    background-color: var(--mitsu-red);
+    border-color: var(--mitsu-red);
+    color: #FFFFFF;
+}
+
+/* =========================================================
+   RATING PELAYANAN RIO YANG MEMUASKAN
+   ========================================================= */
+.sales-rating-box {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3px;
+    padding: 8px 14px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    background-color: rgba(230, 0, 18, 0.05);
+    border: 1px solid rgba(230, 0, 18, 0.18);
+}
+
+.sales-stars {
+    color: #F5A623;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+.sales-rating-score {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    font-size: 0.92rem;
+    color: var(--mitsu-text);
+}
+
+.sales-rating-text {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--mitsu-red);
+    letter-spacing: 0.3px;
+}
+
+.rio-rating-summary {
+    margin-top: 36px;
+    padding: 26px 30px;
+    border-radius: 14px;
+    background-color: var(--mitsu-gray);
+    border: 1.5px solid var(--mitsu-border);
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.rating-summary-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.rating-comments-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    padding-top: 18px;
+    border-top: 1px solid var(--mitsu-border);
+}
+
+.rating-comment-card {
+    background-color: var(--white);
+    border: 1px solid var(--mitsu-border);
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.rating-comment-quote {
+    font-size: 0.84rem;
+    line-height: 1.55;
+    color: var(--mitsu-text);
+    font-style: italic;
+}
+
+.rating-comment-author {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--mitsu-red);
+}
+
+@media (max-width: 900px) {
+    .rating-comments-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.rating-pill-badge {
+    display: inline-block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    color: var(--mitsu-red);
+    margin-bottom: 6px;
+}
+
+.rating-big-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.rating-big-number {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.3rem;
+    font-weight: 800;
+    line-height: 1;
+    color: var(--mitsu-text);
+}
+
+.rating-stars-lg {
+    color: #F5A623;
+    font-size: 0.95rem;
+    margin-bottom: 3px;
+}
+
+.rating-sub-caption {
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--mitsu-muted);
+}
+
+.rating-summary-right {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.rating-stat-item {
+    background-color: var(--white);
+    border: 1px solid var(--mitsu-border);
+    border-radius: 10px;
+    padding: 12px 16px;
+    min-width: 125px;
+    text-align: center;
+}
+
+.rating-stat-item strong {
+    display: block;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    font-weight: 800;
+    color: var(--mitsu-red);
+}
+
+.rating-stat-item span {
+    font-size: 0.78rem;
+    color: var(--mitsu-muted);
+    font-weight: 600;
+}
+
+body.dark-mode .sales-rating-box {
+    background-color: rgba(245, 166, 35, 0.1);
+    border-color: rgba(245, 166, 35, 0.28);
+}
+
+body.dark-mode .rio-rating-summary {
+    background-color: #181C24;
+    border-color: #2E3544;
+}
+
+body.dark-mode .rating-stat-item {
+    background-color: #1E232D;
+    border-color: #2E3544;
+}
+
+body.dark-mode .rating-comment-card {
+    background-color: #1E232D;
+    border-color: #2E3544;
+}
+
+body.dark-mode .rating-comment-quote {
+    color: #E5E9F0;
+}
+
+.comment-stars {
+    color: #F5A623;
+    font-size: 0.78rem;
+    letter-spacing: 1px;
+}
+
+/* =========================================================
+   ANIMASI MODERN, ELEGAN & PROFESIONAL
+   ========================================================= */
+.scroll-progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, var(--mitsu-red) 0%, #FF4D5A 100%);
+    transform-origin: left center;
+    transform: scaleX(0);
+    z-index: 1200;
+    pointer-events: none;
+}
+
+.navbar {
+    transition: padding 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                background-color 0.28s ease,
+                box-shadow 0.28s ease,
+                border-color 0.28s ease;
+}
+
+.navbar.navbar-scrolled {
+    padding: 8px 0;
+    box-shadow: 0 10px 28px rgba(15, 17, 21, 0.09);
+}
+
+.nav-link {
+    position: relative;
+    transition: background-color 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+                color 0.25s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.2s ease;
+}
+
+.nav-link:active {
+    transform: scale(0.97);
+}
+
+.filter-btn {
+    transition: all 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.filter-btn:active {
+    transform: scale(0.97);
+}
+
+.car-card {
+    transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+                border-color 0.28s ease;
+}
+
+.btn-promo-wa {
+    transition: background-color 0.25s ease,
+                transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.24s ease;
+}
+
+.btn-promo-wa:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(29, 168, 81, 0.26);
+}
+
+.btn-promo-wa:active {
+    transform: scale(0.98);
+}
+
+.rating-comment-card {
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                border-color 0.25s ease;
+}
+
+.rating-comment-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-sm);
+    border-color: rgba(230, 0, 18, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    .scroll-progress-bar,
+    .navbar,
+    .nav-link,
+    .filter-btn,
+    .car-card,
+    .car-img-full,
+    .btn-promo-wa,
+    .rating-comment-card,
+    .social-circle,
+    .floating-wa {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+/* =========================================================
+   PENYEMPURNAAN VISIBILITAS & KONTRAS PENUH PADA MODE GELAP
+   ========================================================= */
+body.dark-mode .top-bar {
+    background-color: #0B0E14;
+    color: #E5E9F0;
+    border-bottom-color: #FF3B49;
+}
+
+body.dark-mode .top-bar i {
+    color: #FF5A67;
+}
+
+body.dark-mode .top-bar a {
+    color: #7CFFB2;
+    background-color: rgba(37, 211, 102, 0.14);
+    border: 1px solid rgba(37, 211, 102, 0.35);
+    padding: 3px 10px;
+    border-radius: 999px;
+}
+
+body.dark-mode .top-bar a:hover {
+    background-color: rgba(37, 211, 102, 0.24);
+    color: #FFFFFF;
+}
+
+body.dark-mode .top-bar a i {
+    color: #4ADE80;
+}
+
+body.dark-mode .sales-title {
+    color: #FF6B78;
+}
+
+body.dark-mode .sales-rating-score {
+    color: #FFFFFF;
+}
+
+body.dark-mode .sales-rating-text {
+    color: #FFD54F;
+}
+
+body.dark-mode .sales-dealer-note {
+    color: #C4CDD9;
+}
+
+body.dark-mode .section-eyebrow {
+    color: #FF6B78;
+}
+
+body.dark-mode .section-desc {
+    color: #C4CDD9;
+}
+
+body.dark-mode .car-category {
+    color: #FF6B78;
+}
+
+body.dark-mode .feature-icon-wrap {
+    background-color: rgba(255, 90, 103, 0.18);
+    border: 1px solid rgba(255, 90, 103, 0.35);
+}
+
+body.dark-mode .feature-icon-wrap i {
+    color: #FF7582;
+}
+
+body.dark-mode .feature-item p {
+    color: #C4CDD9;
+}
+
+body.dark-mode .rating-pill-badge {
+    color: #FF6B78;
+}
+
+body.dark-mode .rating-big-number {
+    color: #FFFFFF;
+}
+
+body.dark-mode .rating-sub-caption {
+    color: #CBD2DF;
+}
+
+body.dark-mode .rating-stat-item strong {
+    color: #FF7582;
+}
+
+body.dark-mode .rating-stat-item span {
+    color: #C4CDD9;
+}
+
+body.dark-mode .rating-comment-author {
+    color: #FF7582;
+}
+
+body.dark-mode .footer {
+    background-color: #0B0E14;
+    border-top-color: #FF3B49;
+}
+
+body.dark-mode .footer-brand-header h3 {
+    color: #FFFFFF;
+}
+
+body.dark-mode .footer-brand-header span {
+    color: #FF7582;
+}
+
+body.dark-mode .footer-tagline {
+    color: #CBD2DF;
+}
+
+body.dark-mode .social-circle {
+    background-color: #1F2633;
+    border: 1.5px solid rgba(255, 255, 255, 0.28);
+    color: #FFFFFF;
+}
+
+body.dark-mode .social-circle.wa {
+    background-color: rgba(37, 211, 102, 0.18);
+    border-color: rgba(74, 222, 128, 0.55);
+    color: #7CFFB2;
+}
+
+body.dark-mode .social-circle.fb {
+    background-color: rgba(59, 130, 246, 0.2);
+    border-color: rgba(96, 165, 250, 0.55);
+    color: #93C5FD;
+}
+
+body.dark-mode .social-circle.ig {
+    background-color: rgba(236, 72, 153, 0.2);
+    border-color: rgba(244, 114, 182, 0.55);
+    color: #F9A8D4;
+}
+
+body.dark-mode .social-circle.tt {
+    background-color: rgba(255, 90, 103, 0.2);
+    border-color: rgba(255, 117, 130, 0.6);
+    color: #FF9AA2;
+}
+
+body.dark-mode .footer-bottom {
+    background-color: #07090D;
+    border-top-color: rgba(255, 255, 255, 0.14);
+}
+
+body.dark-mode .footer-bottom-center {
+    color: #A7B0C0;
+}

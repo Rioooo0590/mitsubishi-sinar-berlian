@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap: ganti URL di bawah sesuai domain resmi website setelah di-hosting
+# Sitemap: https://contoh-domain-anda.com/sitemap.xml
