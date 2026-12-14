@@ -1392,3 +1392,13 @@ body.dark-mode .footer-bottom-center {
     left: 0 !important;
     top: 7px !important;
 }
+.series-list li::before {
+    content: '' !important;
+    width: 5px !important;
+    height: 5px !important;
+    border-radius: 50% !important;
+    background-color: var(--mitsu-red) !important;
+    position: absolute !important;
+    left: 0 !important;
+    top: 7px !important;
+}
