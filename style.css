@@ -1,5 +1,5 @@
 /* =========================================================
-   ELEGANT & PROFESSIONAL DESIGN — MITSUBISHI MOTORS IDENTIC
+   ELEGANT & PROFESSIONAL DESIGN â€” MITSUBISHI MOTORS IDENTIC
    - Floating Pill Navbar Proporsional dengan Nama Lengkap
    - GSAP Smooth Animations
    ========================================================= */
@@ -459,7 +459,7 @@ body.dark-mode .nav-link.active {
 }
 
 .series-list li::before {
-    content: '▪';
+    content: 'â–ª';
     color: var(--mitsu-red);
     position: absolute;
     left: 0;
@@ -1296,177 +1296,6 @@ body.dark-mode .footer-bottom-center {
     color: #A7B0C0;
 }
 /* =========================================================
-   NAVBAR SERAGAM DESKTOP & HP
-   ========================================================= */
-.navbar-content {
-    flex-wrap: nowrap !important;
-    gap: 12px !important;
-}
-
-.navbar-brand {
-    flex-shrink: 0;
-}
-
-.navbar-nav {
-    flex-wrap: nowrap !important;
-    gap: 6px !important;
-}
-
-.nav-link,
-.theme-toggle-btn {
-    white-space: nowrap !important;
-    flex-shrink: 0;
-}
-
-@media (max-width: 768px) {
-    .navbar .container {
-        padding: 0 12px !important;
-    }
-
-    .navbar-content {
-        gap: 8px !important;
-        overflow-x: auto !important;
-        -webkit-overflow-scrolling: touch;
-        scrollbar-width: none;
-    }
-
-    .navbar-content::-webkit-scrollbar {
-        display: none;
-    }
-
-    .brand-main {
-        font-size: 0.78rem !important;
-        letter-spacing: 0.3px !important;
-    }
-
-    .brand-sub {
-        font-size: 0.65rem !important;
-    }
-/* =========================================================
-   NAVBAR SERAGAM DESKTOP & HP (PAS TANPA MELUBER)
-   ========================================================= */
-.navbar-content {
-    flex-wrap: nowrap !important;
-    gap: 12px !important;
-}
-
-.navbar-brand,
-.navbar-nav {
-    min-width: 0;
-}
-
-.navbar-nav {
-    flex-wrap: nowrap !important;
-    gap: 6px !important;
-}
-
-.nav-link,
-.theme-toggle-btn {
-    white-space: nowrap !important;
-}
-
-@media (max-width: 768px) {
-    .navbar {
-        padding: 8px 0 !important;
-    }
-
-    .navbar .container {
-        padding: 0 10px !important;
-    }
-
-    .navbar-content {
-        gap: 6px !important;
-        overflow-x: hidden !important;
-    }
-
-    .navbar-brand {
-        gap: 6px !important;
-        flex-shrink: 1 !important;
-    }
-
-    .mitsubishi-svg-logo {
-        width: 24px !important;
-        height: auto !important;
-    }
-
-    .brand-main {
-        font-size: 0.64rem !important;
-        letter-spacing: 0.1px !important;
-    }
-
-    .brand-sub {
-        display: none !important;
-    }
-
-    .navbar-nav {
-        gap: 3px !important;
-        flex-shrink: 1 !important;
-    }
-
-    .nav-link {
-        font-size: 0.63rem !important;
-        padding: 4px 6px !important;
-        border-radius: 4px !important;
-    }
-
-    .theme-toggle-btn {
-        font-size: 0.62rem !important;
-        padding: 4px 7px !important;
-        gap: 4px !important;
-    }
-}
-@media (max-width: 768px) {
-    .navbar {
-        padding: 7px 0 !important;
-    }
-
-    .navbar .container {
-        padding: 0 8px !important;
-    }
-
-    .navbar-content {
-        gap: 4px !important;
-        overflow-x: hidden !important;
-    }
-
-    .navbar-brand {
-        gap: 4px !important;
-        flex-shrink: 1 !important;
-    }
-
-    .mitsubishi-svg-logo {
-        width: 20px !important;
-        height: auto !important;
-    }
-
-    .brand-main {
-        font-size: 0.56rem !important;
-        letter-spacing: 0 !important;
-        white-space: nowrap !important;
-    }
-
-    .brand-sub {
-        display: none !important;
-    }
-
-    .navbar-nav {
-        gap: 2px !important;
-        flex-shrink: 1 !important;
-    }
-
-    .nav-link {
-        font-size: 0.56rem !important;
-        padding: 4px 5px !important;
-        border-radius: 4px !important;
-    }
-
-    .theme-toggle-btn {
-        font-size: 0.55rem !important;
-        padding: 4px 6px !important;
-        gap: 3px !important;
-    }
-}
-/* =========================================================
    NAVBAR SERAGAM DESKTOP & HP (MUAT PENUH DI LAYAR HP)
    ========================================================= */
 .navbar-content {
@@ -1545,4 +1374,3 @@ body.dark-mode .footer-bottom-center {
         gap: 2px !important;
     }
 }
-
