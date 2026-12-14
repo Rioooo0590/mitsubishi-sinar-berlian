@@ -1295,3 +1295,65 @@ body.dark-mode .footer-bottom {
 body.dark-mode .footer-bottom-center {
     color: #A7B0C0;
 }
+/* =========================================================
+   NAVBAR SERAGAM DESKTOP & HP
+   ========================================================= */
+.navbar-content {
+    flex-wrap: nowrap !important;
+    gap: 12px !important;
+}
+
+.navbar-brand {
+    flex-shrink: 0;
+}
+
+.navbar-nav {
+    flex-wrap: nowrap !important;
+    gap: 6px !important;
+}
+
+.nav-link,
+.theme-toggle-btn {
+    white-space: nowrap !important;
+    flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+    .navbar .container {
+        padding: 0 12px !important;
+    }
+
+    .navbar-content {
+        gap: 8px !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+
+    .navbar-content::-webkit-scrollbar {
+        display: none;
+    }
+
+    .brand-main {
+        font-size: 0.78rem !important;
+        letter-spacing: 0.3px !important;
+    }
+
+    .brand-sub {
+        font-size: 0.65rem !important;
+    }
+
+    .navbar-nav {
+        gap: 4px !important;
+    }
+
+    .nav-link {
+        font-size: 0.72rem !important;
+        padding: 5px 8px !important;
+    }
+
+    .theme-toggle-btn {
+        font-size: 0.7rem !important;
+        padding: 5px 9px !important;
+    }
+}
