@@ -1415,4 +1415,55 @@ body.dark-mode .footer-bottom-center {
         gap: 4px !important;
     }
 }
+@media (max-width: 768px) {
+    .navbar {
+        padding: 7px 0 !important;
+    }
+
+    .navbar .container {
+        padding: 0 8px !important;
+    }
+
+    .navbar-content {
+        gap: 4px !important;
+        overflow-x: hidden !important;
+    }
+
+    .navbar-brand {
+        gap: 4px !important;
+        flex-shrink: 1 !important;
+    }
+
+    .mitsubishi-svg-logo {
+        width: 20px !important;
+        height: auto !important;
+    }
+
+    .brand-main {
+        font-size: 0.56rem !important;
+        letter-spacing: 0 !important;
+        white-space: nowrap !important;
+    }
+
+    .brand-sub {
+        display: none !important;
+    }
+
+    .navbar-nav {
+        gap: 2px !important;
+        flex-shrink: 1 !important;
+    }
+
+    .nav-link {
+        font-size: 0.56rem !important;
+        padding: 4px 5px !important;
+        border-radius: 4px !important;
+    }
+
+    .theme-toggle-btn {
+        font-size: 0.55rem !important;
+        padding: 4px 6px !important;
+        gap: 3px !important;
+    }
+}
 
