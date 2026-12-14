@@ -459,12 +459,14 @@ body.dark-mode .nav-link.active {
 }
 
 .series-list li::before {
-    content: 'â–ª';
-    color: var(--mitsu-red);
+    content: '';
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background-color: var(--mitsu-red);
     position: absolute;
     left: 0;
-    top: -1px;
-    font-size: 0.8rem;
+    top: 7px;
 }
 
 /* Tombol Dapatkan Promo (Masuk ke WA) */
@@ -1296,11 +1298,11 @@ body.dark-mode .footer-bottom-center {
     color: #A7B0C0;
 }
 /* =========================================================
-   NAVBAR SERAGAM DESKTOP & HP (MUAT PENUH DI LAYAR HP)
+   SERAGAM DESKTOP & HP: NAVBAR SATU BARIS & BULLET KATALOG
    ========================================================= */
 .navbar-content {
-    flex-wrap: nowrap !important;
-    gap: 12px !important;
+    flex-wrap: nowrap;
+    gap: 14px;
 }
 
 .navbar-brand,
@@ -1309,37 +1311,53 @@ body.dark-mode .footer-bottom-center {
 }
 
 .navbar-nav {
-    flex-wrap: nowrap !important;
-    gap: 6px !important;
+    flex-wrap: nowrap;
+    gap: 6px;
 }
 
 .nav-link,
 .theme-toggle-btn {
-    white-space: nowrap !important;
+    white-space: nowrap;
+}
+
+.series-list li {
+    padding-left: 14px;
+    position: relative;
+}
+
+.series-list li::before {
+    content: '';
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background-color: var(--mitsu-red);
+    position: absolute;
+    left: 0;
+    top: 7px;
 }
 
 @media (max-width: 768px) {
     .navbar {
-        padding: 6px 0 !important;
+        padding: 6px 0;
     }
 
     .navbar .container {
-        padding: 0 8px !important;
+        padding: 0 8px;
     }
 
     .navbar-content {
-        gap: 4px !important;
-        overflow-x: hidden !important;
+        gap: 4px;
+        overflow-x: hidden;
     }
 
     .navbar-brand {
-        gap: 4px !important;
-        flex-shrink: 1 !important;
+        gap: 4px;
+        flex-shrink: 1;
     }
 
     .mitsubishi-svg-logo {
-        width: 18px !important;
-        height: auto !important;
+        width: 18px;
+        height: auto;
     }
 
     .brand-text-group {
@@ -1347,58 +1365,30 @@ body.dark-mode .footer-bottom-center {
     }
 
     .brand-main {
-        font-size: 0.5rem !important;
-        letter-spacing: 0 !important;
-        white-space: nowrap !important;
-        line-height: 1.1 !important;
+        font-size: 0.5rem;
+        letter-spacing: 0;
+        white-space: nowrap;
+        line-height: 1.1;
     }
 
     .brand-sub {
-        display: none !important;
+        display: none;
     }
 
     .navbar-nav {
-        gap: 2px !important;
-        flex-shrink: 0 !important;
+        gap: 2px;
+        flex-shrink: 0;
     }
 
     .nav-link {
-        font-size: 0.52rem !important;
-        padding: 4px 4px !important;
-        border-radius: 4px !important;
+        font-size: 0.52rem;
+        padding: 4px 4px;
+        border-radius: 4px;
     }
 
     .theme-toggle-btn {
-        font-size: 0.5rem !important;
-        padding: 4px 5px !important;
-        gap: 2px !important;
+        font-size: 0.5rem;
+        padding: 4px 5px;
+        gap: 2px;
     }
-}
-/* =========================================================
-   PERBAIKAN BULLET KATALOG AGAR TIDAK MUNCUL KARAKTER ANEH
-   ========================================================= */
-.series-list li {
-    padding-left: 14px !important;
-    position: relative !important;
-}
-
-.series-list li::before {
-    content: '' !important;
-    width: 5px !important;
-    height: 5px !important;
-    border-radius: 50% !important;
-    background-color: var(--mitsu-red) !important;
-    position: absolute !important;
-    left: 0 !important;
-    top: 7px !important;
-}
-.series-list li::before {
-    content: '' !important;
-    width: 5px !important;
-    height: 5px !important;
-    border-radius: 50% !important;
-    background-color: var(--mitsu-red) !important;
-    position: absolute !important;
-    left: 0 !important;
-    top: 7px !important;
 }
