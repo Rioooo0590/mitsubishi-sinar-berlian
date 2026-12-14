@@ -1342,18 +1342,77 @@ body.dark-mode .footer-bottom-center {
     .brand-sub {
         font-size: 0.65rem !important;
     }
+/* =========================================================
+   NAVBAR SERAGAM DESKTOP & HP (PAS TANPA MELUBER)
+   ========================================================= */
+.navbar-content {
+    flex-wrap: nowrap !important;
+    gap: 12px !important;
+}
+
+.navbar-brand,
+.navbar-nav {
+    min-width: 0;
+}
+
+.navbar-nav {
+    flex-wrap: nowrap !important;
+    gap: 6px !important;
+}
+
+.nav-link,
+.theme-toggle-btn {
+    white-space: nowrap !important;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 8px 0 !important;
+    }
+
+    .navbar .container {
+        padding: 0 10px !important;
+    }
+
+    .navbar-content {
+        gap: 6px !important;
+        overflow-x: hidden !important;
+    }
+
+    .navbar-brand {
+        gap: 6px !important;
+        flex-shrink: 1 !important;
+    }
+
+    .mitsubishi-svg-logo {
+        width: 24px !important;
+        height: auto !important;
+    }
+
+    .brand-main {
+        font-size: 0.64rem !important;
+        letter-spacing: 0.1px !important;
+    }
+
+    .brand-sub {
+        display: none !important;
+    }
 
     .navbar-nav {
-        gap: 4px !important;
+        gap: 3px !important;
+        flex-shrink: 1 !important;
     }
 
     .nav-link {
-        font-size: 0.72rem !important;
-        padding: 5px 8px !important;
+        font-size: 0.63rem !important;
+        padding: 4px 6px !important;
+        border-radius: 4px !important;
     }
 
     .theme-toggle-btn {
-        font-size: 0.7rem !important;
-        padding: 5px 9px !important;
+        font-size: 0.62rem !important;
+        padding: 4px 7px !important;
+        gap: 4px !important;
     }
 }
+
