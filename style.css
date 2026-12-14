@@ -1466,4 +1466,83 @@ body.dark-mode .footer-bottom-center {
         gap: 3px !important;
     }
 }
+/* =========================================================
+   NAVBAR SERAGAM DESKTOP & HP (MUAT PENUH DI LAYAR HP)
+   ========================================================= */
+.navbar-content {
+    flex-wrap: nowrap !important;
+    gap: 12px !important;
+}
+
+.navbar-brand,
+.navbar-nav {
+    min-width: 0;
+}
+
+.navbar-nav {
+    flex-wrap: nowrap !important;
+    gap: 6px !important;
+}
+
+.nav-link,
+.theme-toggle-btn {
+    white-space: nowrap !important;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 6px 0 !important;
+    }
+
+    .navbar .container {
+        padding: 0 8px !important;
+    }
+
+    .navbar-content {
+        gap: 4px !important;
+        overflow-x: hidden !important;
+    }
+
+    .navbar-brand {
+        gap: 4px !important;
+        flex-shrink: 1 !important;
+    }
+
+    .mitsubishi-svg-logo {
+        width: 18px !important;
+        height: auto !important;
+    }
+
+    .brand-text-group {
+        min-width: 0;
+    }
+
+    .brand-main {
+        font-size: 0.5rem !important;
+        letter-spacing: 0 !important;
+        white-space: nowrap !important;
+        line-height: 1.1 !important;
+    }
+
+    .brand-sub {
+        display: none !important;
+    }
+
+    .navbar-nav {
+        gap: 2px !important;
+        flex-shrink: 0 !important;
+    }
+
+    .nav-link {
+        font-size: 0.52rem !important;
+        padding: 4px 4px !important;
+        border-radius: 4px !important;
+    }
+
+    .theme-toggle-btn {
+        font-size: 0.5rem !important;
+        padding: 4px 5px !important;
+        gap: 2px !important;
+    }
+}
 
